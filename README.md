@@ -83,7 +83,7 @@ Atualmente, são utilizadas taxas de câmbio predefinidas no código, pelo que o
 
 5. Executar a aplicação através do botão **Run**.
 
-## 📋 Requisitos
+## Requisitos
 
 - Android Studio.
 - Kotlin.
